@@ -19,6 +19,7 @@
     </x-slot>
 
     {{-- Tabla de tickets de soporte --}}
+    {{-- Repair this section --}}
     <div class="mt-6 bg-white rounded-lg shadow overflow-hidden">
         <table class="w-full text-sm text-left text-gray-500">
             <thead class="text-xs text-gray-700 uppercase bg-gray-50">
