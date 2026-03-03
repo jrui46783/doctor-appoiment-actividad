@@ -34,6 +34,14 @@
             'href'   => route('admin.doctors.index'),
             'active' => request()->routeIs('admin.doctors.*'),
         ],
+        // --- Soporte ---
+        // Enlace al módulo de tickets de soporte
+        [
+            'name'   => 'Soporte',
+            'icon'   => 'fa-solid fa-headset',
+            'href'   => route('admin.tickets.index'),
+            'active' => request()->routeIs('admin.tickets.*'),
+        ],
     ];
 @endphp
 
